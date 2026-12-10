@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="149.112pt" viewBox="0 0 468 149.112" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T13:13:19.087121</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 149.112 
+L 468 149.112 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="PathCollection_1">
+    <path d="M 53.58 86.507452 
+C 57.876781 86.507452 61.998156 84.800322 65.036439 81.762039 
+C 68.074722 78.723756 69.781852 74.602381 69.781852 70.3056 
+C 69.781852 66.008819 68.074722 61.887444 65.036439 58.849161 
+C 61.998156 55.810878 57.876781 54.103748 53.58 54.103748 
+C 49.283219 54.103748 45.161844 55.810878 42.123561 58.849161 
+C 39.085278 61.887444 37.378148 66.008819 37.378148 70.3056 
+C 37.378148 74.602381 39.085278 78.723756 42.123561 81.762039 
+C 45.161844 84.800322 49.283219 86.507452 53.58 86.507452 
+z
+" clip-path="url(#p2a42b315bb)" style="fill: #dceaf6"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 89.062588 70.3056 
+Q 109.380678 70.3056 128.580735 70.3056 
+" clip-path="url(#p2a42b315bb)" style="fill: none; stroke: #7e898c; stroke-linecap: round"/>
+    <path d="M 124.580735 68.3056 
+L 128.580735 70.3056 
+L 124.580735 72.3056 
+z
+" clip-path="url(#p2a42b315bb)" style="fill: #7e898c; stroke: #7e898c; stroke-linecap: round"/>
+   </g>
+   <g id="PathCollection_2">
+    <path d="M 157.74 86.507452 
+C 162.036781 86.507452 166.158156 84.800322 169.196439 81.762039 
+C 172.234722 78.723756 173.941852 74.602381 173.941852 70.3056 
+C 173.941852 66.008819 172.234722 61.887444 169.196439 58.849161 
+C 166.158156 55.810878 162.036781 54.103748 157.74 54.103748 
+C 153.443219 54.103748 149.321844 55.810878 146.283561 58.849161 
+C 143.245278 61.887444 141.538148 66.008819 141.538148 70.3056 
+C 141.538148 74.602381 143.245278 78.723756 146.283561 81.762039 
+C 149.321844 84.800322 153.443219 86.507452 157.74 86.507452 
+z
+" clip-path="url(#p2a42b315bb)" style="fill: #fbe9d8"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 193.222588 70.3056 
+Q 213.540678 70.3056 232.740735 70.3056 
+" clip-path="url(#p2a42b315bb)" style="fill: none; stroke: #7e898c; stroke-linecap: round"/>
+    <path d="M 228.740735 68.3056 
+L 232.740735 70.3056 
+L 228.740735 72.3056 
+z
+" clip-path="url(#p2a42b315bb)" style="fill: #7e898c; stroke: #7e898c; stroke-linecap: round"/>
+   </g>
+   <g id="PathCollection_3">
+    <path d="M 261.9 86.507452 
+C 266.196781 86.507452 270.318156 84.800322 273.356439 81.762039 
+C 276.394722 78.723756 278.101852 74.602381 278.101852 70.3056 
+C 278.101852 66.008819 276.394722 61.887444 273.356439 58.849161 
+C 270.318156 55.810878 266.196781 54.103748 261.9 54.103748 
+C 257.603219 54.103748 253.481844 55.810878 250.443561 58.849161 
+C 247.405278 61.887444 245.698148 66.008819 245.698148 70.3056 
+C 245.698148 74.602381 247.405278 78.723756 250.443561 81.762039 
+C 253.481844 84.800322 257.603219 86.507452 261.9 86.507452 
+z
+" clip-path="url(#p2a42b315bb)" style="fill: #e7e2f1"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 297.378274 70.3056 
+Q 319.55884 70.3056 340.621372 70.3056 
+" clip-path="url(#p2a42b315bb)" style="fill: none; stroke: #7e898c; stroke-linecap: round"/>
+    <path d="M 336.621372 68.3056 
+L 340.621372 70.3056 
+L 336.621372 72.3056 
+z
+" clip-path="url(#p2a42b315bb)" style="fill: #7e898c; stroke: #7e898c; stroke-linecap: round"/>
+   </g>
+   <g id="PathCollection_4">
+    <path d="M 369.78 86.507452 
+C 374.076781 86.507452 378.198156 84.800322 381.236439 81.762039 
+C 384.274722 78.723756 385.981852 74.602381 385.981852 70.3056 
+C 385.981852 66.008819 384.274722 61.887444 381.236439 58.849161 
+C 378.198156 55.810878 374.076781 54.103748 369.78 54.103748 
+C 365.483219 54.103748 361.361844 55.810878 358.323561 58.849161 
+C 355.285278 61.887444 353.578148 66.008819 353.578148 70.3056 
+C 353.578148 74.602381 355.285278 78.723756 358.323561 81.762039 
+C 361.361844 84.800322 365.483219 86.507452 369.78 86.507452 
+z
+" clip-path="url(#p2a42b315bb)" style="fill: #dceeea"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #26343b" x="53.58" y="70.409718" transform="rotate(-0 53.58 70.409718)">131 records</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #26343b" x="53.58" y="83.951381" transform="rotate(-0 53.58 83.951381)">42 families</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #26343b" x="157.74" y="69.499093" transform="rotate(-0 157.74 69.499093)">30 questions</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #26343b" x="157.74" y="83.951381" transform="rotate(-0 157.74 83.951381)">25 families</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #26343b" x="261.9" y="70.409718" transform="rotate(-0 261.9 70.409718)">24 references</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #26343b" x="261.9" y="83.951381" transform="rotate(-0 261.9 83.951381)">24 families</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #26343b" x="369.78" y="70.409718" transform="rotate(-0 369.78 70.409718)">30 timed</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #26343b" x="369.78" y="83.095186" transform="rotate(-0 369.78 83.095186)">6 repeats / arm</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5e6a70" x="25.68" y="127.028595" transform="rotate(-0 25.68 127.028595)">The six absence questions have no positive reference and are excluded from hit@5.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2a42b315bb">
+   <rect x="10.8" y="10.8" width="446.4" height="127.512"/>
+  </clipPath>
+ </defs>
+</svg>

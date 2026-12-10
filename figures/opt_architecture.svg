@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="149.112pt" viewBox="0 0 468 149.112" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T13:13:18.958351</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 149.112 
+L 468 149.112 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.96 83.0568 
+L 90.78 83.0568 
+L 90.78 46.9284 
+L 21.96 46.9284 
+z
+" clip-path="url(#pc8c3cba182)" style="fill: #ffffff; stroke: #2462a2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 94.642588 65.20512 
+Q 100.453969 65.20512 105.147316 65.20512 
+" clip-path="url(#pc8c3cba182)" style="fill: none; stroke: #7e898c; stroke-linecap: round"/>
+    <path d="M 101.147316 63.20512 
+L 105.147316 65.20512 
+L 101.147316 67.20512 
+z
+" clip-path="url(#pc8c3cba182)" style="fill: #7e898c; stroke: #7e898c; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 111.24 83.0568 
+L 180.06 83.0568 
+L 180.06 46.9284 
+L 111.24 46.9284 
+z
+" clip-path="url(#pc8c3cba182)" style="fill: #ffffff; stroke: #7864a5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 183.922588 65.20512 
+Q 189.733969 65.20512 194.427316 65.20512 
+" clip-path="url(#pc8c3cba182)" style="fill: none; stroke: #7e898c; stroke-linecap: round"/>
+    <path d="M 190.427316 63.20512 
+L 194.427316 65.20512 
+L 190.427316 67.20512 
+z
+" clip-path="url(#pc8c3cba182)" style="fill: #7e898c; stroke: #7e898c; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 200.52 83.0568 
+L 269.34 83.0568 
+L 269.34 46.9284 
+L 200.52 46.9284 
+z
+" clip-path="url(#pc8c3cba182)" style="fill: #ffffff; stroke: #278675; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 273.202588 65.20512 
+Q 279.013969 65.20512 283.707316 65.20512 
+" clip-path="url(#pc8c3cba182)" style="fill: none; stroke: #7e898c; stroke-linecap: round"/>
+    <path d="M 279.707316 63.20512 
+L 283.707316 65.20512 
+L 279.707316 67.20512 
+z
+" clip-path="url(#pc8c3cba182)" style="fill: #7e898c; stroke: #7e898c; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 289.8 83.0568 
+L 358.62 83.0568 
+L 358.62 46.9284 
+L 289.8 46.9284 
+z
+" clip-path="url(#pc8c3cba182)" style="fill: #ffffff; stroke: #c16a2a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 362.482588 65.20512 
+Q 368.293969 65.20512 372.987316 65.20512 
+" clip-path="url(#pc8c3cba182)" style="fill: none; stroke: #7e898c; stroke-linecap: round"/>
+    <path d="M 368.987316 63.20512 
+L 372.987316 65.20512 
+L 368.987316 67.20512 
+z
+" clip-path="url(#pc8c3cba182)" style="fill: #7e898c; stroke: #7e898c; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 379.08 83.0568 
+L 447.9 83.0568 
+L 447.9 46.9284 
+L 379.08 46.9284 
+z
+" clip-path="url(#pc8c3cba182)" style="fill: #ffffff; stroke: #2462a2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="25.68" y="63.514352" transform="rotate(-0 25.68 63.514352)">ARCHIVE</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="25.68" y="76.26338" transform="rotate(-0 25.68 76.26338)">131 records</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="114.96" y="63.514352" transform="rotate(-0 114.96 63.514352)">PASSAGES</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="114.96" y="75.855255" transform="rotate(-0 114.96 75.855255)">9,069 chunks</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="204.24" y="62.974305" transform="rotate(-0 204.24 62.974305)">QUESTION</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="204.24" y="76.26338" transform="rotate(-0 204.24 76.26338)">LCD + version</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="293.52" y="63.514352" transform="rotate(-0 293.52 63.514352)">BM25</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="293.52" y="75.48838" transform="rotate(-0 293.52 75.48838)">global or scoped</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="382.8" y="63.460539" transform="rotate(-0 382.8 63.460539)">AUDIT</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="382.8" y="75.48838" transform="rotate(-0 382.8 75.48838)">top 5 + time</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5e6a70" x="21.96" y="124.478355" transform="rotate(-0 21.96 124.478355)">Exact-version identity is supplied in the query; annotation checks occur after ranking.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc8c3cba182">
+   <rect x="10.8" y="10.8" width="446.4" height="127.512"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="149.112pt" viewBox="0 0 468 149.112" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T13:13:18.671358</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 149.112 
+L 468 149.112 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 20.1 52.02888 
+L 116.82 52.02888 
+L 116.82 35.87736 
+L 20.1 35.87736 
+z
+" clip-path="url(#p3ad5a9857f)" style="fill: #ffffff; stroke: #b8c2c7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 167.04 52.02888 
+L 263.76 52.02888 
+L 263.76 35.87736 
+L 167.04 35.87736 
+z
+" clip-path="url(#p3ad5a9857f)" style="fill: #dceaf6"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 315.84 52.02888 
+L 412.56 52.02888 
+L 412.56 35.87736 
+L 315.84 35.87736 
+z
+" clip-path="url(#p3ad5a9857f)" style="fill: #fbe9d8"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 20.1 76.25616 
+L 116.82 76.25616 
+L 116.82 60.10464 
+L 20.1 60.10464 
+z
+" clip-path="url(#p3ad5a9857f)" style="fill: #ffffff; stroke: #b8c2c7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 167.04 76.25616 
+L 263.76 76.25616 
+L 263.76 60.10464 
+L 167.04 60.10464 
+z
+" clip-path="url(#p3ad5a9857f)" style="fill: #dceaf6"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 315.84 76.25616 
+L 412.56 76.25616 
+L 412.56 60.10464 
+L 315.84 60.10464 
+z
+" clip-path="url(#p3ad5a9857f)" style="fill: #f0f1f0"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 20.1 100.48344 
+L 116.82 100.48344 
+L 116.82 84.33192 
+L 20.1 84.33192 
+z
+" clip-path="url(#p3ad5a9857f)" style="fill: #ffffff; stroke: #b8c2c7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 167.04 100.48344 
+L 263.76 100.48344 
+L 263.76 84.33192 
+L 167.04 84.33192 
+z
+" clip-path="url(#p3ad5a9857f)" style="fill: #dceaf6"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 315.84 100.48344 
+L 412.56 100.48344 
+L 412.56 84.33192 
+L 315.84 84.33192 
+z
+" clip-path="url(#p3ad5a9857f)" style="fill: #f0f1f0"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="20.1" y="30.227379" transform="rotate(-0 20.1 30.227379)">SAME INDEX</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="167.04" y="30.227379" transform="rotate(-0 167.04 30.227379)">CORPUS-WIDE</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="315.84" y="30.227379" transform="rotate(-0 315.84 30.227379)">VERSION-SCOPED</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="23.82" y="47.046987" transform="rotate(-0 23.82 47.046987)">LCD A · v8</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="171.504" y="46.298589" transform="rotate(-0 171.504 46.298589)">eligible</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="320.304" y="46.298589" transform="rotate(-0 320.304 46.298589)">eligible</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="23.82" y="71.274267" transform="rotate(-0 23.82 71.274267)">LCD B · v3</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="171.504" y="70.525869" transform="rotate(-0 171.504 70.525869)">eligible</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #788083" x="320.304" y="71.349306" transform="rotate(-0 320.304 71.349306)">excluded</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="23.82" y="95.501547" transform="rotate(-0 23.82 95.501547)">LCD C · v4</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="171.504" y="94.753149" transform="rotate(-0 171.504 94.753149)">eligible</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #788083" x="320.304" y="95.576586" transform="rotate(-0 320.304 95.576586)">excluded</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5e6a70" x="20.1" y="132.156669" transform="rotate(-0 20.1 132.156669)">Illustrative labels; in the run each scoped ID comes from the question.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3ad5a9857f">
+   <rect x="10.8" y="10.8" width="446.4" height="127.512"/>
+  </clipPath>
+ </defs>
+</svg>

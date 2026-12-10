@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="140.796pt" viewBox="0 0 468 140.796" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T17:15:48.568265</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 140.796 
+L 468 140.796 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.24 81.52296 
+L 141 81.52296 
+L 141 49.73736 
+L 18.24 49.73736 
+z
+" clip-path="url(#pb8dfb32073)" style="fill: #ffffff; stroke: #2462a2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 148.44 81.52296 
+L 263.76 81.52296 
+L 263.76 49.73736 
+L 148.44 49.73736 
+z
+" clip-path="url(#pb8dfb32073)" style="fill: #ffffff; stroke: #7864a5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 271.2 81.52296 
+L 438.6 81.52296 
+L 438.6 49.73736 
+L 271.2 49.73736 
+z
+" clip-path="url(#pb8dfb32073)" style="fill: #ffffff; stroke: #278675; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="18.24" y="30.048113" transform="rotate(-0 18.24 30.048113)">Indexed text</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="22.704" y="62.371556" transform="rotate(-0 22.704 62.371556)">TITLE</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="22.704" y="73.482921" transform="rotate(-0 22.704 73.482921)">policy + version</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="152.904" y="62.366907" transform="rotate(-0 152.904 62.366907)">SECTION</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="152.904" y="73.243648" transform="rotate(-0 152.904 73.243648)">coverage context</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="275.664" y="62.366907" transform="rotate(-0 275.664 62.366907)">BODY</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="275.664" y="73.482921" transform="rotate(-0 275.664 73.482921)">mapped source spans</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637078" x="18.24" y="116.421075" transform="rotate(-0 18.24 116.421075)">Same indexed text and global BM25 weights are used in both arms.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb8dfb32073">
+   <rect x="10.8" y="10.8" width="446.4" height="119.196"/>
+  </clipPath>
+ </defs>
+</svg>

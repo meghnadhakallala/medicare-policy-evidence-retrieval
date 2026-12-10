@@ -1,0 +1,14 @@
+{
+  "embedding": {
+    "repository": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "local_path": "models/embedding",
+    "downloaded_at": "2026-10-31T10:17:13.655917+00:00"
+  },
+  "generator": {
+    "repository": "google/flan-t5-small",
+    "revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+    "local_path": "models/generator",
+    "downloaded_at": "2026-10-31T10:17:38.921614+00:00"
+  }
+}

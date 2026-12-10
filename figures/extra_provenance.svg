@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="140.796pt" viewBox="0 0 468 140.796" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T17:15:49.422306</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 140.796 
+L 468 140.796 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 113.238501 74.3712 
+Q 119.610528 74.3712 124.864522 74.3712 
+" clip-path="url(#pc8732d4a38)" style="fill: none; stroke: #26343b; stroke-linecap: round"/>
+    <path d="M 121.264522 72.5712 
+L 124.864522 74.3712 
+L 121.264522 76.1712 
+z
+" clip-path="url(#pc8732d4a38)" style="fill: #26343b; stroke: #26343b; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 224.838501 74.3712 
+Q 231.210528 74.3712 236.464522 74.3712 
+" clip-path="url(#pc8732d4a38)" style="fill: none; stroke: #26343b; stroke-linecap: round"/>
+    <path d="M 232.864522 72.5712 
+L 236.464522 74.3712 
+L 232.864522 76.1712 
+z
+" clip-path="url(#pc8732d4a38)" style="fill: #26343b; stroke: #26343b; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 336.438501 74.3712 
+Q 342.810528 74.3712 348.064522 74.3712 
+" clip-path="url(#pc8732d4a38)" style="fill: none; stroke: #26343b; stroke-linecap: round"/>
+    <path d="M 344.464522 72.5712 
+L 348.064522 74.3712 
+L 344.464522 76.1712 
+z
+" clip-path="url(#pc8732d4a38)" style="fill: #26343b; stroke: #26343b; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 21.96 74.3712 
+L 109.38 74.3712 
+" clip-path="url(#pc8732d4a38)" style="fill: none; stroke: #2462a2; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 133.56 74.3712 
+L 220.98 74.3712 
+" clip-path="url(#pc8732d4a38)" style="fill: none; stroke: #c16a2a; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 245.16 74.3712 
+L 332.58 74.3712 
+" clip-path="url(#pc8732d4a38)" style="fill: none; stroke: #7864a5; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 356.76 74.3712 
+L 444.18 74.3712 
+" clip-path="url(#pc8732d4a38)" style="fill: none; stroke: #278675; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="21.96" y="55.794459" transform="rotate(-0 21.96 55.794459)">SOURCE</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="21.96" y="90.622869" transform="rotate(-0 21.96 90.622869)">archive digest</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="133.56" y="55.794459" transform="rotate(-0 133.56 55.794459)">REFERENCE</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="133.56" y="90.622869" transform="rotate(-0 133.56 90.622869)">quote + offsets</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="245.16" y="55.794459" transform="rotate(-0 245.16 55.794459)">RANKINGS</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="245.16" y="90.492048" transform="rotate(-0 245.16 90.492048)">passage IDs</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="356.76" y="55.794459" transform="rotate(-0 356.76 55.794459)">RESULTS</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="356.76" y="90.622869" transform="rotate(-0 356.76 90.622869)">audit + figures</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637078" x="21.96" y="120.394275" transform="rotate(-0 21.96 120.394275)">Hashes establish file identity, not reference adequacy.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc8732d4a38">
+   <rect x="10.8" y="10.8" width="446.4" height="119.196"/>
+  </clipPath>
+ </defs>
+</svg>

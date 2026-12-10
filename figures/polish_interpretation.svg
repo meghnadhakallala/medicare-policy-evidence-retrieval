@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="146.34pt" viewBox="0 0 468 146.34" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T18:14:40.263173</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 146.34 
+L 468 146.34 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 25.68 83.565 
+L 141 83.565 
+" clip-path="url(#pcce3434a29)" style="fill: none; stroke: #2462a2; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 170.76 83.565 
+L 286.08 83.565 
+" clip-path="url(#pcce3434a29)" style="fill: none; stroke: #c16a2a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 315.84 83.565 
+L 431.16 83.565 
+" clip-path="url(#pcce3434a29)" style="fill: none; stroke: #278675; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="25.68" y="57.625664" transform="rotate(-0 25.68 57.625664)">COVERAGE</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="25.68" y="74.662562" transform="rotate(-0 25.68 74.662562)">18/24 → 19/24</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="170.76" y="57.625664" transform="rotate(-0 170.76 57.625664)">LATENCY</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="170.76" y="75.094828" transform="rotate(-0 170.76 75.094828)">3.96 → 1.17 ms</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="315.84" y="57.630422" transform="rotate(-0 315.84 57.630422)">IDENTITY</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="315.84" y="74.662562" transform="rotate(-0 315.84 74.662562)">53/150 → 0/150</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637078" x="25.68" y="124.497087" transform="rotate(-0 25.68 124.497087)">Exploratory observations; identity is enforced in the scoped condition.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcce3434a29">
+   <rect x="10.8" y="10.8" width="446.4" height="124.74"/>
+  </clipPath>
+ </defs>
+</svg>

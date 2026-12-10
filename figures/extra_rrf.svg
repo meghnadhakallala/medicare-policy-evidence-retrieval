@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="140.796pt" viewBox="0 0 468 140.796" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T17:15:48.627948</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 140.796 
+L 468 140.796 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 116.755518 43.464559 
+Q 137.2795 53.511655 156.799311 63.06718 
+" clip-path="url(#p4568f6b5ea)" style="fill: none; stroke: #2462a2; stroke-linecap: round"/>
+    <path d="M 154.357359 59.867669 
+L 156.799311 63.06718 
+L 152.774531 63.101035 
+z
+" clip-path="url(#p4568f6b5ea)" style="fill: #2462a2; stroke: #2462a2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 116.755518 95.344841 
+Q 137.2795 85.297745 156.799311 75.74222 
+" clip-path="url(#p4568f6b5ea)" style="fill: none; stroke: #c16a2a; stroke-linecap: round"/>
+    <path d="M 152.774531 75.708365 
+L 156.799311 75.74222 
+L 154.357359 78.941731 
+z
+" clip-path="url(#p4568f6b5ea)" style="fill: #c16a2a; stroke: #c16a2a; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 289.937366 68.4114 
+Q 305.609462 68.4114 320.163524 68.4114 
+" clip-path="url(#p4568f6b5ea)" style="fill: none; stroke: #26343b; stroke-linecap: round"/>
+    <path d="M 316.563524 66.6114 
+L 320.163524 68.4114 
+L 316.563524 70.2114 
+z
+" clip-path="url(#p4568f6b5ea)" style="fill: #26343b; stroke: #26343b; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2462a2" x="21.96" y="45.256694" transform="rotate(-0 21.96 45.256694)">BM25 top 20</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c16a2a" x="21.96" y="98.983175" transform="rotate(-0 21.96 98.983175)">MiniLM top 20</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="167.04" y="71.170775" transform="rotate(-0 167.04 71.170775)">Reciprocal-rank fusion</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="328.86" y="61.237775" transform="rotate(-0 328.86 61.237775)">Top five</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="328.86" y="78.730863" transform="rotate(-0 328.86 78.730863)">damping k = 60</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #637078" x="21.96" y="123.572835" transform="rotate(-0 21.96 123.572835)">Secondary comparator; no new model is trained.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4568f6b5ea">
+   <rect x="10.8" y="10.8" width="446.4" height="119.196"/>
+  </clipPath>
+ </defs>
+</svg>

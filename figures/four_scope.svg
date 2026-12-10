@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="154.656pt" viewBox="0 0 468 154.656" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T18:03:53.398942</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 154.656 
+L 468 154.656 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.24 59.5872 
+L 122.4 59.5872 
+L 122.4 44.50752 
+L 18.24 44.50752 
+z
+" clip-path="url(#p595d1059bc)" style="fill: #ffffff; stroke: #2462a2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 18.24 80.87616 
+L 122.4 80.87616 
+L 122.4 65.79648 
+L 18.24 65.79648 
+z
+" clip-path="url(#p595d1059bc)" style="fill: #ffffff; stroke: #7864a5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 18.24 102.16512 
+L 122.4 102.16512 
+L 122.4 87.08544 
+L 18.24 87.08544 
+z
+" clip-path="url(#p595d1059bc)" style="fill: #ffffff; stroke: #278675; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 135.558501 72.8928 
+Q 150.29816 72.8928 163.919786 72.8928 
+" clip-path="url(#p595d1059bc)" style="fill: none; stroke: #aebbbf; stroke-linecap: round"/>
+    <path d="M 160.319786 71.0928 
+L 163.919786 72.8928 
+L 160.319786 74.6928 
+z
+" clip-path="url(#p595d1059bc)" style="fill: #aebbbf; stroke: #aebbbf; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 258.323269 72.8928 
+Q 272.131998 72.8928 284.822692 72.8928 
+" clip-path="url(#p595d1059bc)" style="fill: none; stroke: #aebbbf; stroke-linecap: round"/>
+    <path d="M 281.222692 71.0928 
+L 284.822692 72.8928 
+L 281.222692 74.6928 
+z
+" clip-path="url(#p595d1059bc)" style="fill: #aebbbf; stroke: #aebbbf; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 293.52 90.6336 
+L 420 90.6336 
+L 420 52.9344 
+L 293.52 52.9344 
+z
+" clip-path="url(#p595d1059bc)" style="fill: #ffffff; stroke: #c16a2a; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="18.24" y="35.597406" transform="rotate(-0 18.24 35.597406)">One shared corpus</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="21.96" y="55.104423" transform="rotate(-0 21.96 55.104423)">LCD A · version 8</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="21.96" y="76.393383" transform="rotate(-0 21.96 76.393383)">LCD B · version 3</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="21.96" y="97.682342" transform="rotate(-0 21.96 97.682342)">LCD C · version 4</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="172.62" y="60.799475" transform="rotate(-0 172.62 60.799475)">Exact identifier</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="172.62" y="79.645875" transform="rotate(-0 172.62 79.645875)">from the question</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="299.1" y="68.076104" transform="rotate(-0 299.1 68.076104)">ELIGIBLE PASSAGES</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343b" x="299.1" y="81.447549" transform="rotate(-0 299.1 81.447549)">named record only</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5e6a70" x="18.24" y="134.559574" transform="rotate(-0 18.24 134.559574)">Illustrative IDs; the actual filter does not validate whether the query is current.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p595d1059bc">
+   <rect x="10.8" y="10.8" width="446.4" height="133.056"/>
+  </clipPath>
+ </defs>
+</svg>
